@@ -14,7 +14,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "FIOCoreBlocks",
-            url: "https://github.com/Fractal-IO-Technology/fractal_core_blocks-ios-dist/releases/download/v0.1.0/FIOCoreBlocks.xcframework.zip",
-            checksum: "ac4eb9e30fabf539159b8bdd122ac4ae882ab0d6527a3eee311be7fa04920f87"),
+            url: "https://github.com/Fractal-IO-Technology/fractal_core_blocks-ios-dist/releases/download/v0.2.0/FIOCoreBlocks.xcframework.zip",
+            checksum: "eeabc0e402698c3da8fc87adc28d9c3a9a8608a8f38404e90f3564c5a1a0d6cf"),
     ]
 )
